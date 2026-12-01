@@ -93,8 +93,53 @@ h2 { font-size: clamp(34px, 4.6vw, 58px); line-height: 1.02; letter-spacing: -0.
 .tag { display: inline-block; font-family: var(--mono); font-size: 12px; color: var(--teal); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; margin-bottom: 18px; }
 .case h3 { font-size: 40px; line-height: 1; letter-spacing: -0.03em; }
 .case-client { color: var(--muted); margin-top: 10px; }
-.case-link { display: inline-block; margin-top: 22px; font-family: var(--mono); font-size: 14px; color: var(--accent); border-bottom: 1px solid transparent; }
+.case-link { display: inline-block; margin-top: 14px; font-family: var(--mono); font-size: 14px; color: var(--accent); border-bottom: 1px solid transparent; }
 .case-link:hover { border-color: var(--accent); }
+.demo-box {
+  margin-top: 22px;
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+.demo-btn { padding: 12px 18px; font-size: 14px; }
+.demo-hint {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+  max-width: 34ch;
+}
+.demo-hint.center-text { max-width: none; margin-top: 14px; }
+.demo-hint strong { color: var(--text); font-weight: 600; }
+.creds {
+  width: 100%;
+  margin-top: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(16, 32, 30, 0.72);
+  font-family: var(--mono);
+  font-size: 13px;
+  display: grid;
+  gap: 8px;
+}
+.creds-title { color: var(--teal); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
+.creds p { display: grid; grid-template-columns: 64px 1fr; gap: 8px; align-items: center; color: var(--muted); }
+.creds span { color: var(--muted); }
+.creds code, .demo-hint code {
+  color: var(--accent);
+  background: var(--ink-2);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-family: var(--mono);
+  font-size: 12px;
+  word-break: break-all;
+}
+.demo-strip {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
 .case-body { display: grid; gap: 22px; }
 .case-block h4 { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 6px; }
 .stack { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
